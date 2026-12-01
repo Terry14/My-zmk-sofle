@@ -63,7 +63,7 @@ layers:
   - {t: '$$mdi:keyboard-return$$', h: '&Mo_sym2'}
   - {t: '$$mdi:backspace$$', h: '&mo_nav'}
   - {t: '$$mdi:backspace-reverse-outline$$', h: '&mo_sys'}
-  - '&to_numpad'
+  - {t: '$$mdi:minus-circle-outline$$', type: none}
   - {t: '$$mdi:minus-circle-outline$$', type: none}
   Sys:
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$'}
